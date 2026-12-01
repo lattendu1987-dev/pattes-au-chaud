@@ -11,7 +11,7 @@ tagline = "Guides d'achat pour bien équiper vos animaux, surtout quand il fait 
 base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/"
 # Identifiant Partenaires Amazon.fr (ex. "pattesauchaud-21"). Vide = liens sans commission.
 amazon_tag = "pattesauchaud-21"
-updated = "2026-11-27"
+updated = "2026-12-01"
 
 [[guide]]
 slug = "bottes-chien-hiver"
@@ -626,4 +626,38 @@ picks = [
 ]
 faq = [
   { q = "Peut-on offrir des friandises de Noël humaines ?", a = "Non : le chocolat et beaucoup d'aliments de fête ne conviennent pas aux animaux. Choisissez des friandises prévues pour eux." },
+]
+
+[[guide]]
+slug = "garde-animal-vacances-noel"
+date = "2026-12-01"
+icon = "🏠"
+title = "Partir pendant les fêtes : les accessoires pour que votre animal soit bien gardé"
+description = "Distributeur de croquettes, fontaine, caméra, sac de voyage : les critères pour préparer la garde de votre chien ou chat pendant les vacances de Noël."
+intro = "Pendant les fêtes, beaucoup de propriétaires s'absentent quelques jours. Qu'un proche passe chez vous ou que votre animal parte en garde, quelques accessoires simplifient la vie de tout le monde."
+sections = [
+  { h = "Si votre chat reste à la maison", bullets = [
+      "Un distributeur de croquettes programmable, en complément des visites, jamais à la place.",
+      "Une fontaine à eau ou plusieurs bols d'eau répartis dans la maison.",
+      "Une litière supplémentaire si les visites sont espacées.",
+      "Une caméra intérieure pour prendre des nouvelles à distance.",
+  ] },
+  { h = "Si votre animal part en garde", bullets = [
+      "Un sac de voyage avec sa nourriture habituelle, sa gamelle et son jouet préféré.",
+      "Une couverture ou un coussin qui sent la maison, pour le rassurer.",
+      "Une médaille ou un collier avec vos coordonnées à jour.",
+  ] },
+  { h = "Bonnes pratiques", bullets = [
+      "Testez le distributeur et la caméra quelques jours avant de partir.",
+      "Laissez une fiche avec les habitudes de l'animal et le numéro du vétérinaire.",
+      "Réservez tôt : les pensions et pet-sitters sont très demandés pendant les fêtes.",
+  ] },
+]
+picks = [
+  { label = "Distributeurs de croquettes programmables", why = "Pour des repas à heure fixe.", query = "distributeur croquettes automatique chat" },
+  { label = "Caméras pour animaux", why = "Prendre des nouvelles à distance.", query = "caméra surveillance animaux wifi" },
+  { label = "Sacs de voyage pour chien", why = "Tout le nécessaire au même endroit.", query = "sac de voyage chien accessoires" },
+]
+faq = [
+  { q = "Un chat peut-il rester seul tout le week-end avec un distributeur ?", a = "Mieux vaut qu'une personne passe au moins une fois par jour pour vérifier l'eau, la litière et que tout va bien." },
 ]

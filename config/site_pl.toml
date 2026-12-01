@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/pl/"
 # Identyfikator programu AliExpress PL w Awin (awinmid). Puste = linki bez prowizji.
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-11-27"
+updated = "2026-12-01"
 
 [[guide]]
 slug = "buty-dla-psa-zima"
@@ -581,4 +581,37 @@ picks = [
 ]
 faq = [
   { q = "Czy można dać zwierzęciu świąteczne smakołyki dla ludzi?", a = "Nie: czekolada i wiele świątecznych potraw nie jest odpowiednich dla zwierząt. Wybieraj smakołyki przeznaczone dla nich." },
+]
+
+[[guide]]
+slug = "opieka-nad-zwierzeciem-swieta"
+icon = "🏠"
+title = "Wyjazd na święta: akcesoria, dzięki którym zwierzak będzie pod dobrą opieką"
+description = "Automatyczny karmnik, fontanna, kamera, torba podróżna: na co zwrócić uwagę, przygotowując opiekę nad psem lub kotem na święta."
+intro = "W święta wielu opiekunów wyjeżdża na kilka dni. Niezależnie od tego, czy zagląda do was ktoś bliski, czy zwierzę jedzie do opiekuna, kilka akcesoriów ułatwia życie wszystkim."
+sections = [
+  { h = "Gdy kot zostaje w domu", bullets = [
+      "Programowalny karmnik jako uzupełnienie wizyt, nigdy zamiast nich.",
+      "Fontanna lub kilka misek z wodą w różnych miejscach.",
+      "Dodatkowa kuweta, jeśli wizyty są rzadsze.",
+      "Kamera domowa, by sprawdzać, co słychać.",
+  ] },
+  { h = "Gdy zwierzę jedzie do opiekuna", bullets = [
+      "Torba podróżna z jego zwykłą karmą, miską i ulubioną zabawką.",
+      "Kocyk lub poduszka pachnąca domem, dla uspokojenia.",
+      "Adresatka lub obroża z aktualnymi danymi kontaktowymi.",
+  ] },
+  { h = "Dobre nawyki", bullets = [
+      "Przetestuj karmnik i kamerę kilka dni przed wyjazdem.",
+      "Zostaw kartkę z nawykami zwierzęcia i numerem weterynarza.",
+      "Rezerwuj wcześnie: hotele dla zwierząt i opiekunowie są w święta bardzo oblegani.",
+  ] },
+]
+picks = [
+  { label = "Programowalne karmniki", why = "Posiłki o stałej porze.", query = "automatic cat feeder" },
+  { label = "Kamery dla zwierząt", why = "Podgląd na odległość.", query = "wifi pet camera" },
+  { label = "Torby podróżne dla psa", why = "Wszystko w jednym miejscu.", query = "dog travel bag" },
+]
+faq = [
+  { q = "Czy kot może zostać sam na weekend z karmnikiem?", a = "Lepiej, żeby ktoś zaglądał co najmniej raz dziennie, by sprawdzić wodę, kuwetę i czy wszystko jest w porządku." },
 ]

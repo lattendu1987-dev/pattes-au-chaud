@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/en/"
 # Amazon.com Associates tracking ID (e.g. "warmpaws-20"). Empty = links without commission.
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-11-27"
+updated = "2026-12-01"
 
 [[guide]]
 slug = "dog-boots-winter"
@@ -596,4 +596,38 @@ picks = [
 ]
 faq = [
   { q = "Can I give my pet holiday treats meant for people?", a = "No: chocolate and many holiday foods aren't safe for pets. Pick treats made for them." },
+]
+
+[[guide]]
+slug = "pet-care-holiday-travel"
+date = "2026-12-01"
+icon = "🏠"
+title = "Going away for the holidays: the gear to keep your pet well looked after"
+description = "Automatic feeders, water fountains, pet cameras, travel bags: what to look for when preparing pet care for the Christmas break."
+intro = "Over the holidays, lots of owners go away for a few days. Whether a friend drops by or your pet goes to a sitter, a few items make life easier for everyone."
+sections = [
+  { h = "If your cat stays home", bullets = [
+      "A programmable feeder, alongside visits, never instead of them.",
+      "A water fountain or several water bowls around the house.",
+      "An extra litter box if visits are spaced out.",
+      "An indoor camera to check in from afar.",
+  ] },
+  { h = "If your pet goes to a sitter", bullets = [
+      "A travel bag with their usual food, bowl and favorite toy.",
+      "A blanket or cushion that smells like home, for comfort.",
+      "A tag or collar with up-to-date contact details.",
+  ] },
+  { h = "Good habits", bullets = [
+      "Test the feeder and camera a few days before you leave.",
+      "Leave a note with your pet's routine and your vet's number.",
+      "Book early: boarding and pet sitters are in high demand over the holidays.",
+  ] },
+]
+picks = [
+  { label = "Programmable pet feeders", why = "Meals on schedule.", query = "automatic cat feeder" },
+  { label = "Pet cameras", why = "Check in from afar.", query = "wifi pet camera" },
+  { label = "Dog travel bags", why = "Everything in one place.", query = "dog travel bag" },
+]
+faq = [
+  { q = "Can a cat stay alone all weekend with a feeder?", a = "It's better for someone to drop by at least once a day to check water, litter and that all is well." },
 ]
