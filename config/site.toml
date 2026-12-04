@@ -11,7 +11,7 @@ tagline = "Guides d'achat pour bien équiper vos animaux, surtout quand il fait 
 base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/"
 # Identifiant Partenaires Amazon.fr (ex. "pattesauchaud-21"). Vide = liens sans commission.
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-01"
+updated = "2026-12-04"
 
 [[guide]]
 slug = "bottes-chien-hiver"
@@ -660,4 +660,39 @@ picks = [
 ]
 faq = [
   { q = "Un chat peut-il rester seul tout le week-end avec un distributeur ?", a = "Mieux vaut qu'une personne passe au moins une fois par jour pour vérifier l'eau, la litière et que tout va bien." },
+]
+
+[[guide]]
+slug = "jouets-noel-chien-chat-solides"
+date = "2026-12-04"
+icon = "🎾"
+title = "Jouets de Noël pour chien et chat : choisir des jouets solides et sûrs"
+description = "Matière, taille, type de jeu : les critères pour offrir à son animal un jouet qui dure et ne présente pas de danger."
+intro = "Les jouets font partie des cadeaux préférés pour nos animaux à Noël. Pour qu'ils durent plus que quelques minutes et restent sûrs, mieux vaut les choisir selon l'animal et sa façon de jouer."
+sections = [
+  { h = "Selon la façon de jouer", bullets = [
+      "Le mâcheur : caoutchouc naturel épais ou nylon très résistant, pas de peluche fragile.",
+      "Le chien qui rapporte : balle de bonne taille, frisbee souple, corde tressée.",
+      "Le chat chasseur : canne à plumes, souris en tissu, balles légères.",
+      "L'animal qui s'ennuie : jouet distributeur de friandises ou puzzle.",
+  ] },
+  { h = "Les critères qui comptent", bullets = [
+      "Une taille adaptée : le jouet ne doit pas pouvoir être avalé.",
+      "Pas de petites pièces collées (yeux, grelots) qui peuvent se détacher.",
+      "Une matière facile à laver.",
+      "Pour les chiots et chatons, des jouets plus souples adaptés à leurs dents.",
+  ] },
+  { h = "Bonnes pratiques", bullets = [
+      "Surveillez les premières utilisations d'un nouveau jouet.",
+      "Jetez un jouet abîmé ou dont des morceaux se détachent.",
+      "Alternez les jouets d'une semaine à l'autre pour garder l'intérêt.",
+  ] },
+]
+picks = [
+  { label = "Jouets résistants pour chien", why = "Pour les gros mâcheurs.", query = "jouet chien indestructible caoutchouc" },
+  { label = "Cannes à plumes pour chat", why = "Pour réveiller le chasseur.", query = "canne à pêche plumes chat" },
+  { label = "Coffrets de jouets pour chien", why = "Un assortiment pour varier.", query = "lot jouets chien" },
+]
+faq = [
+  { q = "Les peluches sont-elles une bonne idée ?", a = "Pour les chiens calmes, oui. Pour un gros mâcheur, elles risquent d'être vite déchiquetées : préférez le caoutchouc ou la corde." },
 ]

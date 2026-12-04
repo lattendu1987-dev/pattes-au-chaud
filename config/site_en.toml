@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/en/"
 # Amazon.com Associates tracking ID (e.g. "warmpaws-20"). Empty = links without commission.
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-01"
+updated = "2026-12-04"
 
 [[guide]]
 slug = "dog-boots-winter"
@@ -630,4 +630,39 @@ picks = [
 ]
 faq = [
   { q = "Can a cat stay alone all weekend with a feeder?", a = "It's better for someone to drop by at least once a day to check water, litter and that all is well." },
+]
+
+[[guide]]
+slug = "durable-christmas-toys-pets"
+date = "2026-12-04"
+icon = "🎾"
+title = "Christmas toys for dogs and cats: choosing durable, safe toys"
+description = "Material, size, play style: what to look for to give your pet a toy that lasts and stays safe."
+intro = "Toys are among the favorite Christmas gifts for pets. To make them last more than a few minutes and stay safe, pick them based on your pet and how they play."
+sections = [
+  { h = "By play style", bullets = [
+      "The chewer: thick natural rubber or tough nylon, not flimsy plush.",
+      "The fetcher: a properly sized ball, soft frisbee, braided rope.",
+      "The cat hunter: feather wand, fabric mice, light balls.",
+      "The bored pet: treat-dispensing toy or puzzle.",
+  ] },
+  { h = "What to look for", bullets = [
+      "The right size: the toy must not be swallowable.",
+      "No small glued parts (eyes, bells) that could come off.",
+      "Easy-to-clean material.",
+      "Softer toys for puppies and kittens.",
+  ] },
+  { h = "Good habits", bullets = [
+      "Supervise the first uses of a new toy.",
+      "Throw away damaged toys or ones that are coming apart.",
+      "Rotate toys weekly to keep things interesting.",
+  ] },
+]
+picks = [
+  { label = "Durable dog toys", why = "For strong chewers.", query = "indestructible dog toy rubber" },
+  { label = "Cat feather wands", why = "Wake up the hunter.", query = "cat feather wand toy" },
+  { label = "Dog toy sets", why = "Variety in one box.", query = "dog toy set" },
+]
+faq = [
+  { q = "Are plush toys a good idea?", a = "For gentle dogs, yes. Strong chewers will shred them quickly: go for rubber or rope." },
 ]

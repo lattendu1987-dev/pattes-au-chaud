@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/pl/"
 # Identyfikator programu AliExpress PL w Awin (awinmid). Puste = linki bez prowizji.
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-01"
+updated = "2026-12-04"
 
 [[guide]]
 slug = "buty-dla-psa-zima"
@@ -614,4 +614,38 @@ picks = [
 ]
 faq = [
   { q = "Czy kot może zostać sam na weekend z karmnikiem?", a = "Lepiej, żeby ktoś zaglądał co najmniej raz dziennie, by sprawdzić wodę, kuwetę i czy wszystko jest w porządku." },
+]
+
+[[guide]]
+slug = "wytrzymale-zabawki-swiateczne-pies-kot"
+icon = "🎾"
+title = "Świąteczne zabawki dla psa i kota: jak wybrać wytrzymałe i bezpieczne"
+description = "Materiał, rozmiar, styl zabawy: na co zwrócić uwagę, by podarować zwierzęciu zabawkę trwałą i bezpieczną."
+intro = "Zabawki to jedne z ulubionych świątecznych prezentów dla zwierząt. Żeby przetrwały dłużej niż kilka minut i były bezpieczne, dobieraj je do zwierzęcia i jego sposobu zabawy."
+sections = [
+  { h = "Według stylu zabawy", bullets = [
+      "Gryzoń: gruby naturalny kauczuk lub bardzo wytrzymały nylon, nie delikatny plusz.",
+      "Aporter: piłka odpowiedniej wielkości, miękkie frisbee, pleciony sznur.",
+      "Kot łowca: wędka z piórkami, materiałowe myszki, lekkie piłeczki.",
+      "Znudzony zwierzak: zabawka na smakołyki lub łamigłówka.",
+  ] },
+  { h = "Na co zwrócić uwagę", bullets = [
+      "Odpowiedni rozmiar: zabawki nie da się połknąć.",
+      "Brak małych przyklejonych elementów (oczy, dzwoneczki).",
+      "Materiał łatwy do mycia.",
+      "Dla szczeniąt i kociąt miększe zabawki.",
+  ] },
+  { h = "Dobre nawyki", bullets = [
+      "Nadzoruj pierwsze zabawy nową zabawką.",
+      "Wyrzucaj zniszczone zabawki.",
+      "Zmieniaj zabawki co tydzień, by były ciekawe.",
+  ] },
+]
+picks = [
+  { label = "Wytrzymałe zabawki dla psa", why = "Dla mocno gryzących.", query = "indestructible dog toy" },
+  { label = "Wędki z piórkami dla kota", why = "Budzą łowcę.", query = "cat feather wand toy" },
+  { label = "Zestawy zabawek dla psa", why = "Różnorodność w jednym pudełku.", query = "dog toy set" },
+]
+faq = [
+  { q = "Czy pluszaki to dobry pomysł?", a = "Dla spokojnych psów tak. Mocno gryzące szybko je rozszarpią: wybierz kauczuk lub sznur." },
 ]
