@@ -11,7 +11,7 @@ tagline = "Guides d'achat pour bien équiper vos animaux, surtout quand il fait 
 base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/"
 # Identifiant Partenaires Amazon.fr (ex. "pattesauchaud-21"). Vide = liens sans commission.
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-04"
+updated = "2026-12-08"
 
 [[guide]]
 slug = "bottes-chien-hiver"
@@ -695,4 +695,38 @@ picks = [
 ]
 faq = [
   { q = "Les peluches sont-elles une bonne idée ?", a = "Pour les chiens calmes, oui. Pour un gros mâcheur, elles risquent d'être vite déchiquetées : préférez le caoutchouc ou la corde." },
+]
+
+[[guide]]
+slug = "chien-chat-reveillon-bruit"
+date = "2026-12-08"
+icon = "🎆"
+title = "Réveillon et animaux : les accessoires pour un chien ou un chat serein pendant les fêtes"
+description = "Coin refuge, panier fermé, jouets d'occupation : les critères pour aider votre animal à rester calme quand la maison est pleine et que les pétards éclatent."
+intro = "Invités, musique, pétards du 31 décembre : les fêtes peuvent être éprouvantes pour certains chiens et chats. Un coin calme bien préparé et quelques accessoires simples les aident souvent à passer la soirée sereinement."
+sections = [
+  { h = "Préparer un coin refuge", bullets = [
+      "Une pièce calme, loin de l'entrée et de la fête, avec son panier et de l'eau.",
+      "Un panier fermé ou une caisse recouverte d'une couverture pour qu'il se sente à l'abri.",
+      "Un vêtement porté qui sent votre odeur, pour le rassurer.",
+      "Rideaux fermés et un fond sonore doux pour atténuer les bruits extérieurs.",
+  ] },
+  { h = "Des accessoires utiles", bullets = [
+      "Un jouet d'occupation ou à lécher pour détourner son attention.",
+      "Un collier ou une médaille avec vos coordonnées à jour, au cas où il s'échappe.",
+      "Une barrière pour l'empêcher de filer quand la porte s'ouvre.",
+  ] },
+  { h = "Bonnes pratiques", bullets = [
+      "Promenez votre chien avant la tombée de la nuit, avant les premiers pétards.",
+      "Demandez aux invités de ne pas forcer le contact.",
+      "Si votre animal est très anxieux chaque année, parlez-en à votre vétérinaire bien avant les fêtes.",
+  ] },
+]
+picks = [
+  { label = "Paniers fermés pour chat et petit chien", why = "Un abri où se cacher.", query = "panier igloo chat petit chien" },
+  { label = "Tapis de léchage", why = "Pour occuper et détourner l'attention.", query = "tapis de léchage chien" },
+  { label = "Médailles gravées pour animaux", why = "Vos coordonnées toujours sur lui.", query = "médaille gravée chien chat" },
+]
+faq = [
+  { q = "Faut-il rassurer son chien quand il a peur ?", a = "Oui, restez calme et présent, sans en faire trop. Laissez-le aussi aller dans son coin refuge s'il le souhaite." },
 ]

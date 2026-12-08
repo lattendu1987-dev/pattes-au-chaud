@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/en/"
 # Amazon.com Associates tracking ID (e.g. "warmpaws-20"). Empty = links without commission.
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-04"
+updated = "2026-12-08"
 
 [[guide]]
 slug = "dog-boots-winter"
@@ -665,4 +665,38 @@ picks = [
 ]
 faq = [
   { q = "Are plush toys a good idea?", a = "For gentle dogs, yes. Strong chewers will shred them quickly: go for rubber or rope." },
+]
+
+[[guide]]
+slug = "pets-new-year-fireworks-calm"
+date = "2026-12-08"
+icon = "🎆"
+title = "Holidays and pets: the gear for a calm dog or cat during parties and fireworks"
+description = "Safe space, covered bed, enrichment toys: what helps your pet stay calm when the house is full and fireworks go off."
+intro = "Guests, music, New Year's fireworks: the holidays can be stressful for some dogs and cats. A well-prepared quiet spot and a few simple items often help them get through the evening calmly."
+sections = [
+  { h = "Set up a safe space", bullets = [
+      "A quiet room away from the front door and the party, with their bed and water.",
+      "A covered bed or a crate draped with a blanket so they feel sheltered.",
+      "A worn piece of your clothing that smells like you.",
+      "Closed curtains and soft background sound to muffle outside noise.",
+  ] },
+  { h = "Useful gear", bullets = [
+      "An enrichment or lick toy to redirect their attention.",
+      "A collar or tag with up-to-date contact details, in case they slip out.",
+      "A gate to stop them dashing out when the door opens.",
+  ] },
+  { h = "Good habits", bullets = [
+      "Walk your dog before dark, before the first fireworks.",
+      "Ask guests not to force contact.",
+      "If your pet is very anxious every year, talk to your vet well before the holidays.",
+  ] },
+]
+picks = [
+  { label = "Covered pet beds", why = "A place to hide.", query = "covered cat cave bed" },
+  { label = "Lick mats", why = "To keep them busy and distracted.", query = "lick mat for dogs" },
+  { label = "Engraved pet tags", why = "Your details always on them.", query = "engraved pet id tag" },
+]
+faq = [
+  { q = "Should I comfort my scared dog?", a = "Yes, stay calm and present without overdoing it. Let them retreat to their safe space if they want." },
 ]

@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/pl/"
 # Identyfikator programu AliExpress PL w Awin (awinmid). Puste = linki bez prowizji.
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-04"
+updated = "2026-12-08"
 
 [[guide]]
 slug = "buty-dla-psa-zima"
@@ -648,4 +648,37 @@ picks = [
 ]
 faq = [
   { q = "Czy pluszaki to dobry pomysł?", a = "Dla spokojnych psów tak. Mocno gryzące szybko je rozszarpią: wybierz kauczuk lub sznur." },
+]
+
+[[guide]]
+slug = "sylwester-pies-kot-spokoj"
+icon = "🎆"
+title = "Sylwester i święta: akcesoria, które pomogą psu lub kotu zachować spokój"
+description = "Bezpieczny kącik, zamknięte legowisko, zabawki angażujące: co pomaga zwierzęciu zachować spokój, gdy dom jest pełen gości, a na zewnątrz strzelają petardy."
+intro = "Goście, muzyka, sylwestrowe fajerwerki: święta mogą być stresujące dla niektórych psów i kotów. Dobrze przygotowany spokojny kącik i kilka prostych akcesoriów często pomagają im spokojnie przetrwać wieczór."
+sections = [
+  { h = "Przygotuj bezpieczny kącik", bullets = [
+      "Spokojny pokój z dala od wejścia i zabawy, z legowiskiem i wodą.",
+      "Zamknięte legowisko lub klatka przykryta kocem, by zwierzę czuło się bezpiecznie.",
+      "Noszona część twojego ubrania, która pachnie tobą.",
+      "Zasłonięte okna i cicha muzyka w tle, by wytłumić hałas.",
+  ] },
+  { h = "Przydatne akcesoria", bullets = [
+      "Zabawka angażująca lub mata do lizania, by odwrócić uwagę.",
+      "Obroża lub adresatka z aktualnymi danymi, na wypadek ucieczki.",
+      "Barierka, by zwierzę nie wybiegło, gdy otwierają się drzwi.",
+  ] },
+  { h = "Dobre nawyki", bullets = [
+      "Wyprowadź psa przed zmrokiem, zanim zaczną się fajerwerki.",
+      "Poproś gości, by nie narzucali się zwierzęciu.",
+      "Jeśli zwierzę co roku bardzo się boi, porozmawiaj z weterynarzem na długo przed świętami.",
+  ] },
+]
+picks = [
+  { label = "Zamknięte legowiska", why = "Miejsce do schowania się.", query = "covered cat cave bed" },
+  { label = "Maty do lizania", why = "Zajmują i odwracają uwagę.", query = "lick mat for dogs" },
+  { label = "Grawerowane adresatki", why = "Twoje dane zawsze przy zwierzęciu.", query = "engraved pet id tag" },
+]
+faq = [
+  { q = "Czy uspokajać przestraszonego psa?", a = "Tak, bądź spokojny i obecny, bez przesady. Pozwól mu też schować się w bezpiecznym kąciku." },
 ]
