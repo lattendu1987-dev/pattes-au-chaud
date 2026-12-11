@@ -11,7 +11,7 @@ tagline = "Guides d'achat pour bien équiper vos animaux, surtout quand il fait 
 base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/"
 # Identifiant Partenaires Amazon.fr (ex. "pattesauchaud-21"). Vide = liens sans commission.
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-08"
+updated = "2026-12-11"
 
 [[guide]]
 slug = "bottes-chien-hiver"
@@ -729,4 +729,38 @@ picks = [
 ]
 faq = [
   { q = "Faut-il rassurer son chien quand il a peur ?", a = "Oui, restez calme et présent, sans en faire trop. Laissez-le aussi aller dans son coin refuge s'il le souhaite." },
+]
+
+[[guide]]
+slug = "photo-noel-chien-chat-accessoires"
+date = "2026-12-11"
+icon = "📸"
+title = "Photo de Noël avec son animal : les accessoires pour un joli souvenir"
+description = "Bonnet, bandana, nœud, petit décor : les critères pour réussir la photo de Noël de votre chien ou chat, sans le stresser."
+intro = "La photo de Noël avec son animal est devenue une tradition pour beaucoup de familles. Avec quelques accessoires confortables et un peu de patience, on obtient de jolis souvenirs à partager."
+sections = [
+  { h = "Les accessoires qui fonctionnent", bullets = [
+      "Un bandana de Noël : léger et facile à mettre, il convient à la plupart des animaux.",
+      "Un nœud ou un collier festif, à retirer après la photo.",
+      "Un bonnet de Noël adapté à sa taille, seulement s'il le tolère.",
+      "Un plaid rouge ou à carreaux en fond, et quelques décorations incassables.",
+  ] },
+  { h = "Les critères qui comptent", bullets = [
+      "Un tissu doux, sans élastique trop serré ni petites pièces à mâchouiller.",
+      "Une taille réglable, adaptée à son cou ou à sa tête.",
+      "Rien qui gêne la vue, l'ouïe ou les mouvements.",
+  ] },
+  { h = "Les bons gestes", bullets = [
+      "Choisissez un moment où il est calme, après une promenade ou un jeu.",
+      "Utilisez la lumière naturelle près d'une fenêtre, sans flash.",
+      "Récompensez-le avec une friandise et arrêtez dès qu'il montre de l'agacement.",
+  ] },
+]
+picks = [
+  { label = "Bandanas de Noël pour chien et chat", why = "Légers et faciles à mettre.", query = "bandana noel chien chat" },
+  { label = "Colliers et nœuds de Noël", why = "Une touche festive en un geste.", query = "noeud noel chien chat collier" },
+  { label = "Plaids de Noël", why = "Un joli fond pour la photo.", query = "plaid noel rouge carreaux" },
+]
+faq = [
+  { q = "Mon chat refuse tout accessoire, que faire ?", a = "Ne forcez pas : un joli plaid et une décoration en fond suffisent pour une belle photo, sans rien porter." },
 ]

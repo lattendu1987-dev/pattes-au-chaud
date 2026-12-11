@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/pl/"
 # Identyfikator programu AliExpress PL w Awin (awinmid). Puste = linki bez prowizji.
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-08"
+updated = "2026-12-11"
 
 [[guide]]
 slug = "buty-dla-psa-zima"
@@ -681,4 +681,37 @@ picks = [
 ]
 faq = [
   { q = "Czy uspokajać przestraszonego psa?", a = "Tak, bądź spokojny i obecny, bez przesady. Pozwól mu też schować się w bezpiecznym kąciku." },
+]
+
+[[guide]]
+slug = "swiateczne-zdjecie-z-psem-kotem"
+icon = "📸"
+title = "Świąteczne zdjęcie ze zwierzakiem: akcesoria na piękną pamiątkę"
+description = "Czapka, bandana, kokarda, mała dekoracja: na co zwrócić uwagę, by zrobić świąteczne zdjęcie psa lub kota bez stresu."
+intro = "Świąteczne zdjęcie ze zwierzakiem stało się w wielu domach tradycją. Z kilkoma wygodnymi akcesoriami i odrobiną cierpliwości można zrobić piękne zdjęcia do podzielenia się."
+sections = [
+  { h = "Akcesoria, które się sprawdzają", bullets = [
+      "Świąteczna bandana: lekka i łatwa do założenia, pasuje większości zwierząt.",
+      "Świąteczna kokarda lub obroża, zdejmowana po zdjęciu.",
+      "Czapka Mikołaja w odpowiednim rozmiarze, tylko jeśli zwierzę ją toleruje.",
+      "Czerwony lub kraciasty koc jako tło i kilka nietłukących się ozdób.",
+  ] },
+  { h = "Na co zwrócić uwagę", bullets = [
+      "Miękki materiał, bez ciasnej gumki i małych elementów do gryzienia.",
+      "Regulowany rozmiar dopasowany do szyi lub głowy.",
+      "Nic, co zasłania wzrok, słuch lub krępuje ruchy.",
+  ] },
+  { h = "Dobre nawyki", bullets = [
+      "Wybierz spokojny moment, po spacerze lub zabawie.",
+      "Korzystaj z naturalnego światła przy oknie, bez lampy błyskowej.",
+      "Nagradzaj smakołykiem i przerwij, gdy zwierzę się zniecierpliwi.",
+  ] },
+]
+picks = [
+  { label = "Świąteczne bandany", why = "Lekkie i łatwe do założenia.", query = "christmas pet bandana" },
+  { label = "Świąteczne obroże i kokardy", why = "Odświętny akcent w chwilę.", query = "christmas dog cat collar bow" },
+  { label = "Świąteczne koce", why = "Ładne tło do zdjęcia.", query = "red plaid christmas blanket" },
+]
+faq = [
+  { q = "Kot nie chce żadnych akcesoriów. Co robić?", a = "Nie zmuszaj: ładny koc i ozdoby w tle wystarczą na piękne zdjęcie." },
 ]

@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/en/"
 # Amazon.com Associates tracking ID (e.g. "warmpaws-20"). Empty = links without commission.
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-08"
+updated = "2026-12-11"
 
 [[guide]]
 slug = "dog-boots-winter"
@@ -699,4 +699,38 @@ picks = [
 ]
 faq = [
   { q = "Should I comfort my scared dog?", a = "Yes, stay calm and present without overdoing it. Let them retreat to their safe space if they want." },
+]
+
+[[guide]]
+slug = "christmas-photo-pets-accessories"
+date = "2026-12-11"
+icon = "📸"
+title = "Christmas photo with your pet: the accessories for a sweet keepsake"
+description = "Hats, bandanas, bows, a little set: what to look for to take your dog or cat's Christmas photo without stressing them."
+intro = "A Christmas photo with your pet has become a tradition in many homes. With a few comfortable accessories and some patience, you'll get lovely shots to share."
+sections = [
+  { h = "Accessories that work", bullets = [
+      "A Christmas bandana: light and easy to put on, suits most pets.",
+      "A festive bow or collar, removed after the photo.",
+      "A properly sized Santa hat, only if your pet tolerates it.",
+      "A red or plaid blanket as a backdrop and a few shatterproof decorations.",
+  ] },
+  { h = "What to look for", bullets = [
+      "Soft fabric, no tight elastic or small chewable parts.",
+      "Adjustable sizing for the neck or head.",
+      "Nothing that blocks sight, hearing or movement.",
+  ] },
+  { h = "Good habits", bullets = [
+      "Pick a calm moment, after a walk or play session.",
+      "Use natural light near a window, no flash.",
+      "Reward with a treat and stop as soon as your pet seems annoyed.",
+  ] },
+]
+picks = [
+  { label = "Christmas pet bandanas", why = "Light and easy to put on.", query = "christmas pet bandana" },
+  { label = "Christmas collars and bows", why = "A festive touch in seconds.", query = "christmas dog cat collar bow" },
+  { label = "Christmas blankets", why = "A pretty photo backdrop.", query = "red plaid christmas blanket" },
+]
+faq = [
+  { q = "My cat refuses any accessory. What now?", a = "Don't force it: a nice blanket and decorations in the background make a lovely photo without wearing anything." },
 ]
