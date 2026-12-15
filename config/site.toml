@@ -11,7 +11,7 @@ tagline = "Guides d'achat pour bien équiper vos animaux, surtout quand il fait 
 base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/"
 # Identifiant Partenaires Amazon.fr (ex. "pattesauchaud-21"). Vide = liens sans commission.
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-11"
+updated = "2026-12-15"
 
 [[guide]]
 slug = "bottes-chien-hiver"
@@ -763,4 +763,37 @@ picks = [
 ]
 faq = [
   { q = "Mon chat refuse tout accessoire, que faire ?", a = "Ne forcez pas : un joli plaid et une décoration en fond suffisent pour une belle photo, sans rien porter." },
+]
+
+[[guide]]
+slug = "neige-chien-promenade-accessoires"
+date = "2026-12-15"
+icon = "❄️"
+title = "Promenade dans la neige avec son chien : les accessoires pour en profiter sans souci"
+description = "Bottes, manteau imperméable, serviette, baume pour coussinets : les critères pour bien équiper son chien pour les sorties dans la neige."
+intro = "Beaucoup de chiens adorent la neige. Pour que la promenade reste un plaisir, quelques accessoires aident à garder les pattes propres, le corps au sec et le retour à la maison sans dégâts."
+sections = [
+  { h = "Avant de sortir", bullets = [
+      "Des bottes ou un baume protecteur pour les coussinets, surtout sur les trottoirs salés.",
+      "Un manteau imperméable pour les petits chiens ou les chiens à poil ras.",
+      "Un collier ou harnais réfléchissant : il fait nuit tôt et la neige réduit la visibilité.",
+  ] },
+  { h = "Pendant la balade", bullets = [
+      "Évitez de laisser votre chien manger la neige, souvent mêlée de sel ou de saletés.",
+      "Gardez-le en laisse près des étangs gelés et des routes.",
+      "Raccourcissez la sortie s'il fait très froid ou s'il lève les pattes.",
+  ] },
+  { h = "Au retour", bullets = [
+      "Rincez les pattes à l'eau tiède pour retirer le sel et les boules de neige.",
+      "Séchez bien avec une serviette microfibre, entre les coussinets aussi.",
+      "Laissez-le se réchauffer dans un panier douillet, loin des courants d'air.",
+  ] },
+]
+picks = [
+  { label = "Bottes pour chien antidérapantes", why = "Pour les trottoirs salés et glissants.", query = "bottes chien neige antidérapantes" },
+  { label = "Baumes protecteurs pour coussinets", why = "Une barrière contre le froid et le sel.", query = "baume coussinets chien hiver" },
+  { label = "Manteaux imperméables pour chien", why = "Pour rester au sec dans la neige.", query = "manteau chien imperméable hiver" },
+]
+faq = [
+  { q = "Pourquoi des boules de neige se forment-elles entre ses doigts ?", a = "La neige colle aux poils entre les coussinets. Les bottes ou un baume aident, et on peut faire tailler ces poils chez le toiletteur." },
 ]

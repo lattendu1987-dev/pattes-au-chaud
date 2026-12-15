@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/pl/"
 # Identyfikator programu AliExpress PL w Awin (awinmid). Puste = linki bez prowizji.
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-11"
+updated = "2026-12-15"
 
 [[guide]]
 slug = "buty-dla-psa-zima"
@@ -714,4 +714,36 @@ picks = [
 ]
 faq = [
   { q = "Kot nie chce żadnych akcesoriów. Co robić?", a = "Nie zmuszaj: ładny koc i ozdoby w tle wystarczą na piękne zdjęcie." },
+]
+
+[[guide]]
+slug = "spacer-z-psem-po-sniegu"
+icon = "❄️"
+title = "Spacer z psem po śniegu: akcesoria, by cieszyć się nim bez zmartwień"
+description = "Buty, wodoodporna kurtka, ręcznik, balsam do łap: na co zwrócić uwagę, by dobrze przygotować psa na spacery po śniegu."
+intro = "Wiele psów uwielbia śnieg. Żeby spacer był przyjemnością, kilka akcesoriów pomaga utrzymać łapy w czystości, ciało w suchości, a dom bez bałaganu."
+sections = [
+  { h = "Przed wyjściem", bullets = [
+      "Buty lub ochronny balsam do łap, zwłaszcza na posolonych chodnikach.",
+      "Wodoodporna kurtka dla małych lub krótkowłosych psów.",
+      "Odblaskowa obroża lub szelki: wcześnie robi się ciemno, a śnieg ogranicza widoczność.",
+  ] },
+  { h = "Podczas spaceru", bullets = [
+      "Nie pozwalaj psu jeść śniegu, często zmieszanego z solą lub brudem.",
+      "Trzymaj go na smyczy przy zamarzniętych stawach i drogach.",
+      "Skróć spacer przy dużym mrozie lub gdy pies podnosi łapy.",
+  ] },
+  { h = "Po powrocie", bullets = [
+      "Opłucz łapy letnią wodą, by usunąć sól i kulki śniegu.",
+      "Dokładnie osusz ręcznikiem z mikrofibry, także między poduszkami.",
+      "Pozwól psu się ogrzać w przytulnym legowisku, z dala od przeciągów.",
+  ] },
+]
+picks = [
+  { label = "Antypoślizgowe buty dla psa", why = "Na posolone, śliskie chodniki.", query = "non slip dog snow boots" },
+  { label = "Ochronne balsamy do łap", why = "Bariera przed mrozem i solą.", query = "dog paw balm" },
+  { label = "Wodoodporne kurtki dla psa", why = "By pozostać suchym na śniegu.", query = "waterproof dog coat" },
+]
+faq = [
+  { q = "Dlaczego między palcami tworzą się kulki śniegu?", a = "Śnieg przykleja się do sierści między poduszkami. Pomagają buty lub balsam, a groomer może przyciąć tę sierść." },
 ]

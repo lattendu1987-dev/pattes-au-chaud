@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/en/"
 # Amazon.com Associates tracking ID (e.g. "warmpaws-20"). Empty = links without commission.
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-11"
+updated = "2026-12-15"
 
 [[guide]]
 slug = "dog-boots-winter"
@@ -733,4 +733,37 @@ picks = [
 ]
 faq = [
   { q = "My cat refuses any accessory. What now?", a = "Don't force it: a nice blanket and decorations in the background make a lovely photo without wearing anything." },
+]
+
+[[guide]]
+slug = "dog-snow-walk-gear"
+date = "2026-12-15"
+icon = "❄️"
+title = "Snow walks with your dog: the gear to enjoy them worry-free"
+description = "Boots, waterproof coat, towel, paw balm: what to look for to equip your dog for walks in the snow."
+intro = "Many dogs love snow. To keep walks fun, a few items help keep paws clean, bodies dry and the trip home mess-free."
+sections = [
+  { h = "Before heading out", bullets = [
+      "Boots or a protective paw balm, especially on salted sidewalks.",
+      "A waterproof coat for small or short-haired dogs.",
+      "A reflective collar or harness: it gets dark early and snow lowers visibility.",
+  ] },
+  { h = "During the walk", bullets = [
+      "Don't let your dog eat snow, which often contains salt or dirt.",
+      "Keep them leashed near frozen ponds and roads.",
+      "Cut the walk short in very cold weather or if they keep lifting their paws.",
+  ] },
+  { h = "Back home", bullets = [
+      "Rinse paws with lukewarm water to remove salt and snowballs.",
+      "Dry well with a microfiber towel, between the pads too.",
+      "Let them warm up in a cozy bed away from drafts.",
+  ] },
+]
+picks = [
+  { label = "Non-slip dog boots", why = "For salted, slippery sidewalks.", query = "non slip dog snow boots" },
+  { label = "Protective paw balms", why = "A barrier against cold and salt.", query = "dog paw balm winter" },
+  { label = "Waterproof dog coats", why = "To stay dry in the snow.", query = "waterproof winter dog coat" },
+]
+faq = [
+  { q = "Why do snowballs form between my dog's toes?", a = "Snow sticks to the fur between the pads. Boots or a balm help, and a groomer can trim that fur." },
 ]
