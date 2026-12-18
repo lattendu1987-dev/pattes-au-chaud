@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/en/"
 # Amazon.com Associates tracking ID (e.g. "warmpaws-20"). Empty = links without commission.
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-15"
+updated = "2026-12-18"
 
 [[guide]]
 slug = "dog-boots-winter"
@@ -766,4 +766,37 @@ picks = [
 ]
 faq = [
   { q = "Why do snowballs form between my dog's toes?", a = "Snow sticks to the fur between the pads. Boots or a balm help, and a groomer can trim that fur." },
+]
+
+[[guide]]
+slug = "indoor-cat-winter-toys"
+date = "2026-12-18"
+icon = "🧶"
+title = "Indoor cats in winter: games to keep them busy when it's cold"
+description = "Feather wand, balls, tunnel, puzzle toys: ideas and tips to entertain a cat that stays home all winter."
+intro = "In winter, even outdoor cats spend more time inside. A few well-chosen toys help keep them busy, get them moving and spare your curtains."
+sections = [
+  { h = "Games to play together", bullets = [
+      "The feather wand: many cats' favourite, moved like prey.",
+      "A few minutes of play twice a day beat one long session.",
+      "End with a \"catch\" so your cat finishes satisfied.",
+  ] },
+  { h = "Solo games", bullets = [
+      "A foldable tunnel to hide and pounce.",
+      "Light balls or fabric mice to bat around.",
+      "A treat ball so your cat works for its kibble.",
+  ] },
+  { h = "Choosing well", bullets = [
+      "Avoid small parts that come off easily.",
+      "Put string toys away after play.",
+      "Rotate toys every week to keep them new.",
+  ] },
+]
+picks = [
+  { label = "Cat feather wands", why = "The classic game for two.", query = "cat feather wand toy" },
+  { label = "Foldable cat tunnels", why = "To hide and play alone.", query = "collapsible cat tunnel" },
+  { label = "Treat dispensing balls", why = "Keeps your cat busy finding its food.", query = "cat treat dispenser ball" },
+]
+faq = [
+  { q = "My cat ignores every toy. What can I do?", a = "Try at different times, often in the evening, and move the toy slowly, half hidden. Every cat has favourites: feathers, balls or catnip." },
 ]

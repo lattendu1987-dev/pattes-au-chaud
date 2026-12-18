@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/pl/"
 # Identyfikator programu AliExpress PL w Awin (awinmid). Puste = linki bez prowizji.
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-15"
+updated = "2026-12-18"
 
 [[guide]]
 slug = "buty-dla-psa-zima"
@@ -746,4 +746,36 @@ picks = [
 ]
 faq = [
   { q = "Dlaczego między palcami tworzą się kulki śniegu?", a = "Śnieg przykleja się do sierści między poduszkami. Pomagają buty lub balsam, a groomer może przyciąć tę sierść." },
+]
+
+[[guide]]
+slug = "zabawki-dla-kota-zima"
+icon = "🧶"
+title = "Kot domowy zimą: zabawy, które zajmą go, gdy jest zimno"
+description = "Wędka z piórkami, piłki, tunel, zabawki na przysmaki: pomysły i wskazówki, jak zająć kota, który całą zimę spędza w domu."
+intro = "Zimą nawet koty wychodzące częściej zostają w cieple. Kilka dobrze dobranych zabawek pomaga je zająć, rozruszać i oszczędzić firanki."
+sections = [
+  { h = "Zabawy we dwoje", bullets = [
+      "Wędka z piórkami: ulubiona zabawa wielu kotów, prowadzona jak zdobycz.",
+      "Kilka minut zabawy dwa razy dziennie jest lepsze niż jedna długa sesja.",
+      "Zakończ „złapaniem”, by kot był zadowolony.",
+  ] },
+  { h = "Zabawy w pojedynkę", bullets = [
+      "Składany tunel do chowania się i wyskakiwania.",
+      "Lekkie piłki lub materiałowe myszki do turlania.",
+      "Piłka na karmę, by kot szukał swojej porcji.",
+  ] },
+  { h = "Jak dobrze wybrać", bullets = [
+      "Unikaj małych elementów, które łatwo odpadają.",
+      "Chowaj zabawki ze sznurkiem po zabawie.",
+      "Zmieniaj zabawki co tydzień, by były wciąż nowe.",
+  ] },
+]
+picks = [
+  { label = "Wędki z piórkami dla kota", why = "Klasyka zabawy we dwoje.", query = "cat feather wand toy" },
+  { label = "Składane tunele dla kota", why = "Do chowania się i samodzielnej zabawy.", query = "collapsible cat tunnel" },
+  { label = "Piłki na przysmaki", why = "Zajmują kota szukaniem karmy.", query = "cat treat dispenser ball" },
+]
+faq = [
+  { q = "Mój kot ignoruje wszystkie zabawki. Co robić?", a = "Próbuj o różnych porach, często wieczorem, i poruszaj zabawką powoli, częściowo ukrytą. Każdy kot ma swoje ulubione: piórka, piłki lub kocimiętkę." },
 ]

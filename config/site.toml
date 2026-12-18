@@ -11,7 +11,7 @@ tagline = "Guides d'achat pour bien équiper vos animaux, surtout quand il fait 
 base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/"
 # Identifiant Partenaires Amazon.fr (ex. "pattesauchaud-21"). Vide = liens sans commission.
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-15"
+updated = "2026-12-18"
 
 [[guide]]
 slug = "bottes-chien-hiver"
@@ -796,4 +796,37 @@ picks = [
 ]
 faq = [
   { q = "Pourquoi des boules de neige se forment-elles entre ses doigts ?", a = "La neige colle aux poils entre les coussinets. Les bottes ou un baume aident, et on peut faire tailler ces poils chez le toiletteur." },
+]
+
+[[guide]]
+slug = "jouets-chat-interieur-hiver"
+date = "2026-12-18"
+icon = "🧶"
+title = "Chat d'intérieur en hiver : les jeux pour l'occuper quand il fait froid"
+description = "Canne à plumes, balles, tunnel, jouets d'occupation : les idées et critères pour divertir un chat qui reste à la maison tout l'hiver."
+intro = "En hiver, même les chats qui sortent restent plus souvent au chaud. Quelques jeux bien choisis aident à les occuper, à les faire bouger et à éviter qu'ils ne s'en prennent aux rideaux."
+sections = [
+  { h = "Les jeux à faire ensemble", bullets = [
+      "La canne à plumes : le jeu préféré de beaucoup de chats, à imiter comme une proie.",
+      "Quelques minutes de jeu deux fois par jour valent mieux qu'une longue séance.",
+      "Terminez par une « capture » pour que votre chat finisse satisfait.",
+  ] },
+  { h = "Les jeux en autonomie", bullets = [
+      "Un tunnel pliable pour se cacher et surgir.",
+      "Des balles légères ou des souris en tissu à pousser partout.",
+      "Une balle distributrice de croquettes pour chercher sa ration.",
+  ] },
+  { h = "Bien choisir", bullets = [
+      "Évitez les petites pièces qui se détachent facilement.",
+      "Rangez les jouets à ficelle après le jeu.",
+      "Faites tourner les jouets chaque semaine pour garder l'effet nouveauté.",
+  ] },
+]
+picks = [
+  { label = "Cannes à plumes pour chat", why = "Le grand classique du jeu à deux.", query = "canne a peche chat plumes" },
+  { label = "Tunnels pliables pour chat", why = "Pour se cacher et jouer seul.", query = "tunnel chat pliable" },
+  { label = "Balles distributrices de croquettes", why = "Pour l'occuper en cherchant sa ration.", query = "balle distributrice croquettes chat" },
+]
+faq = [
+  { q = "Mon chat ne s'intéresse à aucun jouet. Que faire ?", a = "Essayez à différents moments, souvent le soir, et faites bouger le jouet lentement, à couvert. Chaque chat a ses préférences : plumes, balles ou herbe à chat." },
 ]
