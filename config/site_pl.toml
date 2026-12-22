@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/pl/"
 # Identyfikator programu AliExpress PL w Awin (awinmid). Puste = linki bez prowizji.
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-18"
+updated = "2026-12-22"
 
 [[guide]]
 slug = "buty-dla-psa-zima"
@@ -778,4 +778,36 @@ picks = [
 ]
 faq = [
   { q = "Mój kot ignoruje wszystkie zabawki. Co robić?", a = "Próbuj o różnych porach, często wieczorem, i poruszaj zabawką powoli, częściowo ukrytą. Każdy kot ma swoje ulubione: piórka, piłki lub kocimiętkę." },
+]
+
+[[guide]]
+slug = "szelki-dla-psa-wygodne"
+icon = "🦮"
+title = "Szelki dla psa: jak je wybrać na wygodne spacery"
+description = "Szelki typu Y, z przednim kółkiem, wyściełane, odblaskowe: na co zwrócić uwagę, by dobrać szelki do wielkości i charakteru psa."
+intro = "Przy długich świątecznych spacerach i wyjściach po zmroku dobre szelki sprawiają, że spacer jest przyjemniejszy dla ciebie i psa. Oto jak się w tym odnaleźć."
+sections = [
+  { h = "Główne rodzaje", bullets = [
+      "Szelki typu Y: odsłaniają barki, by pies poruszał się swobodnie.",
+      "Szelki z przednim kółkiem: przydatne dla psów, które ciągną na smyczy.",
+      "Szelki wyściełane: wygodne dla małych psów i na długie spacery.",
+  ] },
+  { h = "Właściwy rozmiar", bullets = [
+      "Zmierz obwód klatki piersiowej tuż za przednimi łapami.",
+      "Pod paski powinny zmieścić się dwa palce.",
+      "Wybierz kilka punktów regulacji dla dokładnego dopasowania.",
+  ] },
+  { h = "Przydatne zimą", bullets = [
+      "Odblaskowe pasy, by być widocznym o zmroku.",
+      "Uchwyt na grzbiecie, by pomóc przy przeszkodzie lub przytrzymać psa.",
+      "Szybkoschnący materiał po spacerze w deszczu lub śniegu.",
+  ] },
+]
+picks = [
+  { label = "Regulowane szelki typu Y", why = "Swoboda ruchu barków.", query = "adjustable y front dog harness" },
+  { label = "Szelki przeciw ciągnięciu", why = "Przednie kółko dla psów, które ciągną.", query = "no pull dog harness" },
+  { label = "Szelki odblaskowe", why = "By być widocznym wieczorem.", query = "reflective dog harness" },
+]
+faq = [
+  { q = "Szelki czy obroża?", a = "Szelki rozkładają nacisk na klatkę piersiową, co wielu właścicieli uważa za wygodniejsze na spacerach. Obroża przydaje się do noszenia identyfikatora." },
 ]

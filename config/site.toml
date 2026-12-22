@@ -11,7 +11,7 @@ tagline = "Guides d'achat pour bien équiper vos animaux, surtout quand il fait 
 base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/"
 # Identifiant Partenaires Amazon.fr (ex. "pattesauchaud-21"). Vide = liens sans commission.
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-18"
+updated = "2026-12-22"
 
 [[guide]]
 slug = "bottes-chien-hiver"
@@ -829,4 +829,37 @@ picks = [
 ]
 faq = [
   { q = "Mon chat ne s'intéresse à aucun jouet. Que faire ?", a = "Essayez à différents moments, souvent le soir, et faites bouger le jouet lentement, à couvert. Chaque chat a ses préférences : plumes, balles ou herbe à chat." },
+]
+
+[[guide]]
+slug = "harnais-chien-confortable"
+date = "2026-12-22"
+icon = "🦮"
+title = "Harnais pour chien : bien le choisir pour des promenades confortables"
+description = "Harnais en H, en Y, anti-traction, réfléchissant : les critères pour choisir un harnais adapté à la taille et au caractère de son chien."
+intro = "Avec les longues promenades des vacances et les sorties à la nuit tombée, un bon harnais rend la balade plus agréable pour vous comme pour votre chien. Voici comment s'y retrouver."
+sections = [
+  { h = "Les principaux modèles", bullets = [
+      "Le harnais en Y : il dégage les épaules et laisse le chien bouger librement.",
+      "Le harnais avec anneau à l'avant : pratique pour les chiens qui tirent en laisse.",
+      "Le harnais rembourré : confortable pour les petits chiens et les longues sorties.",
+  ] },
+  { h = "Trouver la bonne taille", bullets = [
+      "Mesurez le tour de poitrail, juste derrière les pattes avant.",
+      "Vous devez pouvoir glisser deux doigts sous les sangles.",
+      "Choisissez plusieurs points de réglage pour un ajustement précis.",
+  ] },
+  { h = "Les détails utiles en hiver", bullets = [
+      "Des bandes réfléchissantes pour être visible à la tombée de la nuit.",
+      "Une poignée sur le dos pour aider à franchir un obstacle ou à le retenir.",
+      "Un tissu qui sèche vite après une balade sous la pluie ou dans la neige.",
+  ] },
+]
+picks = [
+  { label = "Harnais en Y réglables", why = "Liberté de mouvement des épaules.", query = "harnais chien y reglable" },
+  { label = "Harnais anti-traction", why = "Anneau avant pour les chiens qui tirent.", query = "harnais chien anti traction" },
+  { label = "Harnais réfléchissants", why = "Pour être vu le soir.", query = "harnais chien reflechissant" },
+]
+faq = [
+  { q = "Harnais ou collier ?", a = "Le harnais répartit la pression sur le poitrail, ce que beaucoup de propriétaires trouvent plus confortable pour les promenades. Le collier reste pratique pour porter la médaille d'identification." },
 ]

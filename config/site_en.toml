@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/en/"
 # Amazon.com Associates tracking ID (e.g. "warmpaws-20"). Empty = links without commission.
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-18"
+updated = "2026-12-22"
 
 [[guide]]
 slug = "dog-boots-winter"
@@ -799,4 +799,37 @@ picks = [
 ]
 faq = [
   { q = "My cat ignores every toy. What can I do?", a = "Try at different times, often in the evening, and move the toy slowly, half hidden. Every cat has favourites: feathers, balls or catnip." },
+]
+
+[[guide]]
+slug = "comfortable-dog-harness"
+date = "2026-12-22"
+icon = "🦮"
+title = "Dog harness: how to choose one for comfortable walks"
+description = "Y-front, front-clip, padded, reflective: what to look for to choose a harness that suits your dog's size and temperament."
+intro = "With long holiday walks and outings after dark, a good harness makes walks nicer for you and your dog. Here is how to find your way around."
+sections = [
+  { h = "The main types", bullets = [
+      "The Y-front harness: it frees the shoulders so the dog moves naturally.",
+      "The front-clip harness: handy for dogs that pull on the lead.",
+      "The padded harness: comfortable for small dogs and long walks.",
+  ] },
+  { h = "Getting the right size", bullets = [
+      "Measure the chest girth, just behind the front legs.",
+      "You should fit two fingers under the straps.",
+      "Pick several adjustment points for a precise fit.",
+  ] },
+  { h = "Useful winter details", bullets = [
+      "Reflective strips to be seen at dusk.",
+      "A back handle to help over obstacles or hold your dog close.",
+      "A quick-drying fabric after walks in rain or snow.",
+  ] },
+]
+picks = [
+  { label = "Adjustable Y-front harnesses", why = "Free shoulder movement.", query = "adjustable y front dog harness" },
+  { label = "No-pull harnesses", why = "Front ring for dogs that pull.", query = "no pull dog harness" },
+  { label = "Reflective harnesses", why = "To be seen in the evening.", query = "reflective dog harness" },
+]
+faq = [
+  { q = "Harness or collar?", a = "A harness spreads pressure across the chest, which many owners find more comfortable for walks. A collar is still handy for the ID tag." },
 ]
