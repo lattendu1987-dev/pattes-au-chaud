@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/en/"
 # Amazon.com Associates tracking ID (e.g. "warmpaws-20"). Empty = links without commission.
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-22"
+updated = "2026-12-25"
 
 [[guide]]
 slug = "dog-boots-winter"
@@ -832,4 +832,37 @@ picks = [
 ]
 faq = [
   { q = "Harness or collar?", a = "A harness spreads pressure across the chest, which many owners find more comfortable for walks. A collar is still handy for the ID tag." },
+]
+
+[[guide]]
+slug = "new-year-resolutions-dog-cat"
+date = "2026-12-25"
+icon = "🎯"
+title = "New Year's resolutions with your dog or cat: 5 easy ideas"
+description = "More walks, more play, more cuddles and a tidier home: simple resolutions to keep with your pet, and the accessories that help."
+intro = "The new year is the perfect time to spend more good moments with your companion. Here are simple, easy-to-keep resolutions and a few accessories that help you stick to them."
+sections = [
+  { h = "Move and play more", bullets = [
+      "One new walk a week: a park, a forest, another neighbourhood.",
+      "Ten minutes of play a day, at a set time, to make it a ritual.",
+      "A puzzle toy for days when you're out.",
+  ] },
+  { h = "Learn new tricks", bullets = [
+      "One trick a month: paw, spin, stay.",
+      "Short five-minute sessions, always in a good mood.",
+      "A clicker and treats to reward at the right moment.",
+  ] },
+  { h = "A tidier home", bullets = [
+      "A box to store toys, leads and accessories.",
+      "A programmable feeder for regular meals.",
+      "A photo album of the year with your best memories together.",
+  ] },
+]
+picks = [
+  { label = "Training clickers", why = "To learn new tricks while having fun.", query = "dog training clicker" },
+  { label = "Pet toy storage boxes", why = "Leads and toys always to hand.", query = "pet toy storage box" },
+  { label = "Programmable pet feeders", why = "Regular meals, even on busy days.", query = "automatic pet feeder programmable" },
+]
+faq = [
+  { q = "How do I keep my resolutions?", a = "Pick just one or two, write them on the calendar and link them to a set time of day. Small habits last longer." },
 ]

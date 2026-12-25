@@ -11,7 +11,7 @@ tagline = "Guides d'achat pour bien équiper vos animaux, surtout quand il fait 
 base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/"
 # Identifiant Partenaires Amazon.fr (ex. "pattesauchaud-21"). Vide = liens sans commission.
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-22"
+updated = "2026-12-25"
 
 [[guide]]
 slug = "bottes-chien-hiver"
@@ -862,4 +862,37 @@ picks = [
 ]
 faq = [
   { q = "Harnais ou collier ?", a = "Le harnais répartit la pression sur le poitrail, ce que beaucoup de propriétaires trouvent plus confortable pour les promenades. Le collier reste pratique pour porter la médaille d'identification." },
+]
+
+[[guide]]
+slug = "bonnes-resolutions-chien-chat"
+date = "2026-12-25"
+icon = "🎯"
+title = "Bonnes résolutions avec son chien ou son chat : 5 idées faciles pour la nouvelle année"
+description = "Plus de balades, de jeux, de câlins et une maison mieux organisée : des résolutions simples à tenir avec son animal, et les accessoires qui aident."
+intro = "La nouvelle année est l'occasion parfaite pour passer plus de bons moments avec son compagnon. Voici des résolutions simples, faciles à tenir, et quelques accessoires qui aident à s'y tenir."
+sections = [
+  { h = "Bouger et jouer davantage", bullets = [
+      "Une nouvelle balade par semaine : un parc, une forêt, un autre quartier.",
+      "Dix minutes de jeu par jour, à heure fixe, pour en faire un rituel.",
+      "Un jouet d'occupation pour les journées où vous êtes absent.",
+  ] },
+  { h = "Apprendre de nouveaux tours", bullets = [
+      "Un tour par mois : donner la patte, tourner, rester assis.",
+      "Des séances courtes de cinq minutes, toujours dans la bonne humeur.",
+      "Un clicker et des friandises pour récompenser au bon moment.",
+  ] },
+  { h = "Une maison mieux organisée", bullets = [
+      "Une boîte pour ranger jouets, laisses et accessoires.",
+      "Un distributeur de croquettes programmable pour des repas réguliers.",
+      "Un album photo de l'année avec vos plus beaux souvenirs ensemble.",
+  ] },
+]
+picks = [
+  { label = "Clickers d'éducation", why = "Pour apprendre de nouveaux tours en s'amusant.", query = "clicker education chien" },
+  { label = "Boîtes de rangement pour accessoires", why = "Laisses et jouets toujours à portée de main.", query = "boite rangement jouets chien chat" },
+  { label = "Distributeurs de croquettes programmables", why = "Des repas réguliers, même quand on est occupé.", query = "distributeur croquettes programmable" },
+]
+faq = [
+  { q = "Comment tenir ses résolutions ?", a = "Choisissez-en une ou deux seulement, notez-les sur le calendrier et associez-les à un moment fixe de la journée. Les petites habitudes durent plus longtemps." },
 ]

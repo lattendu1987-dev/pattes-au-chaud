@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/pl/"
 # Identyfikator programu AliExpress PL w Awin (awinmid). Puste = linki bez prowizji.
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-22"
+updated = "2026-12-25"
 
 [[guide]]
 slug = "buty-dla-psa-zima"
@@ -810,4 +810,36 @@ picks = [
 ]
 faq = [
   { q = "Szelki czy obroża?", a = "Szelki rozkładają nacisk na klatkę piersiową, co wielu właścicieli uważa za wygodniejsze na spacerach. Obroża przydaje się do noszenia identyfikatora." },
+]
+
+[[guide]]
+slug = "postanowienia-noworoczne-pies-kot"
+icon = "🎯"
+title = "Postanowienia noworoczne z psem lub kotem: 5 łatwych pomysłów"
+description = "Więcej spacerów, zabawy, przytulania i lepiej zorganizowany dom: proste postanowienia do dotrzymania z pupilem i akcesoria, które pomagają."
+intro = "Nowy rok to idealna okazja, by spędzać więcej dobrych chwil z pupilem. Oto proste postanowienia, łatwe do dotrzymania, i kilka akcesoriów, które w tym pomagają."
+sections = [
+  { h = "Więcej ruchu i zabawy", bullets = [
+      "Jeden nowy spacer w tygodniu: park, las, inna okolica.",
+      "Dziesięć minut zabawy dziennie, o stałej porze, by stało się rytuałem.",
+      "Zabawka interaktywna na dni, gdy cię nie ma.",
+  ] },
+  { h = "Nowe sztuczki", bullets = [
+      "Jedna sztuczka w miesiącu: podaj łapę, obrót, zostań.",
+      "Krótkie, pięciominutowe sesje, zawsze w dobrym humorze.",
+      "Kliker i smakołyki, by nagradzać we właściwym momencie.",
+  ] },
+  { h = "Lepiej zorganizowany dom", bullets = [
+      "Pudełko na zabawki, smycze i akcesoria.",
+      "Programowany podajnik karmy dla regularnych posiłków.",
+      "Album ze zdjęciami z najpiękniejszymi wspólnymi chwilami roku.",
+  ] },
+]
+picks = [
+  { label = "Klikery do szkolenia", why = "Do nauki nowych sztuczek w zabawie.", query = "dog training clicker" },
+  { label = "Pudełka na akcesoria", why = "Smycze i zabawki zawsze pod ręką.", query = "pet toy storage box" },
+  { label = "Programowane podajniki karmy", why = "Regularne posiłki, nawet w zabiegane dni.", query = "automatic pet feeder programmable" },
+]
+faq = [
+  { q = "Jak dotrzymać postanowień?", a = "Wybierz tylko jedno lub dwa, zapisz je w kalendarzu i połącz ze stałą porą dnia. Małe nawyki trwają dłużej." },
 ]
