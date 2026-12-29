@@ -11,7 +11,7 @@ tagline = "Guides d'achat pour bien équiper vos animaux, surtout quand il fait 
 base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/"
 # Identifiant Partenaires Amazon.fr (ex. "pattesauchaud-21"). Vide = liens sans commission.
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-25"
+updated = "2026-12-29"
 
 [[guide]]
 slug = "bottes-chien-hiver"
@@ -895,4 +895,37 @@ picks = [
 ]
 faq = [
   { q = "Comment tenir ses résolutions ?", a = "Choisissez-en une ou deux seulement, notez-les sur le calendrier et associez-les à un moment fixe de la journée. Les petites habitudes durent plus longtemps." },
+]
+
+[[guide]]
+slug = "protege-canape-chien-chat"
+date = "2026-12-29"
+icon = "🛋️"
+title = "Protège-canapé pour chien et chat : garder un salon propre sans priver son animal"
+description = "Housses, plaids imperméables, coussins réservés, rouleaux anti-poils : les critères pour protéger son canapé quand chien ou chat adore s'y installer."
+intro = "En hiver, chiens et chats adorent se blottir sur le canapé. Plutôt que de l'interdire, quelques protections pratiques gardent le salon propre et laissent à chacun sa place au chaud."
+sections = [
+  { h = "Les protections les plus pratiques", bullets = [
+      "Une housse de canapé lavable en machine, ajustée à votre modèle.",
+      "Un plaid imperméable à poser à sa place préférée.",
+      "Un tissu à surface lisse, sur lequel les poils accrochent moins.",
+  ] },
+  { h = "Lui donner sa place", bullets = [
+      "Un coussin ou un panier réservé, posé sur un coin du canapé.",
+      "Un tapis à griffer à côté pour éviter que le chat ne s'en prenne aux accoudoirs.",
+      "Récompensez quand il s'installe au bon endroit.",
+  ] },
+  { h = "L'entretien facile", bullets = [
+      "Un rouleau anti-poils réutilisable pour un coup de propre rapide.",
+      "Un passage d'aspirateur avec embout textile une fois par semaine.",
+      "Un lavage régulier du plaid pour garder une bonne odeur.",
+  ] },
+]
+picks = [
+  { label = "Housses de canapé lavables", why = "Une protection complète et facile à laver.", query = "housse canape extensible lavable" },
+  { label = "Plaids imperméables pour animaux", why = "À poser à sa place préférée.", query = "plaid impermeable chien canape" },
+  { label = "Rouleaux anti-poils réutilisables", why = "Un coup de propre en quelques secondes.", query = "rouleau anti poils animaux reutilisable" },
+]
+faq = [
+  { q = "Comment empêcher le chat de griffer le canapé ?", a = "Proposez un griffoir ou un tapis à griffer juste à côté, frottez-y un peu d'herbe à chat et félicitez-le quand il l'utilise. Une housse épaisse protège en attendant." },
 ]

@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/pl/"
 # Identyfikator programu AliExpress PL w Awin (awinmid). Puste = linki bez prowizji.
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-25"
+updated = "2026-12-29"
 
 [[guide]]
 slug = "buty-dla-psa-zima"
@@ -842,4 +842,36 @@ picks = [
 ]
 faq = [
   { q = "Jak dotrzymać postanowień?", a = "Wybierz tylko jedno lub dwa, zapisz je w kalendarzu i połącz ze stałą porą dnia. Małe nawyki trwają dłużej." },
+]
+
+[[guide]]
+slug = "ochrona-kanapy-pies-kot"
+icon = "🛋️"
+title = "Ochrona kanapy przed psem i kotem: czysty salon bez wyganiania pupila"
+description = "Pokrowce, wodoodporne koce, własna poduszka, rolki do sierści: na co zwrócić uwagę, by chronić kanapę, gdy pies lub kot uwielbia na niej leżeć."
+intro = "Zimą psy i koty uwielbiają wtulać się w kanapę. Zamiast tego zabraniać, kilka praktycznych zabezpieczeń utrzyma salon w czystości i da każdemu ciepłe miejsce."
+sections = [
+  { h = "Najpraktyczniejsze zabezpieczenia", bullets = [
+      "Pokrowiec na kanapę do prania w pralce, dopasowany do modelu.",
+      "Wodoodporny koc w ulubionym miejscu pupila.",
+      "Gładka tkanina, do której sierść mniej się przyczepia.",
+  ] },
+  { h = "Własne miejsce pupila", bullets = [
+      "Poduszka lub legowisko w rogu kanapy.",
+      "Mata do drapania obok, by kot zostawił podłokietniki w spokoju.",
+      "Nagradzaj, gdy kładzie się we właściwym miejscu.",
+  ] },
+  { h = "Łatwe sprzątanie", bullets = [
+      "Rolka do sierści wielokrotnego użytku na szybkie czyszczenie.",
+      "Odkurzanie z końcówką do tapicerki raz w tygodniu.",
+      "Regularne pranie koca, by zachował świeży zapach.",
+  ] },
+]
+picks = [
+  { label = "Pokrowce na kanapę do prania", why = "Pełna ochrona, łatwa w praniu.", query = "stretch sofa cover washable" },
+  { label = "Wodoodporne koce dla zwierząt", why = "Na ulubione miejsce pupila.", query = "waterproof pet blanket couch" },
+  { label = "Rolki do sierści wielokrotnego użytku", why = "Czysta kanapa w kilka sekund.", query = "reusable pet hair remover roller" },
+]
+faq = [
+  { q = "Jak oduczyć kota drapania kanapy?", a = "Postaw drapak lub matę do drapania tuż obok, natrzyj ją odrobiną kocimiętki i chwal kota, gdy z niej korzysta. Gruby pokrowiec chroni w międzyczasie." },
 ]

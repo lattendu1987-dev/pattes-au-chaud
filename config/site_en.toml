@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/en/"
 # Amazon.com Associates tracking ID (e.g. "warmpaws-20"). Empty = links without commission.
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-25"
+updated = "2026-12-29"
 
 [[guide]]
 slug = "dog-boots-winter"
@@ -865,4 +865,37 @@ picks = [
 ]
 faq = [
   { q = "How do I keep my resolutions?", a = "Pick just one or two, write them on the calendar and link them to a set time of day. Small habits last longer." },
+]
+
+[[guide]]
+slug = "pet-sofa-protector"
+date = "2026-12-29"
+icon = "🛋️"
+title = "Sofa protectors for dogs and cats: a clean living room without banning your pet"
+description = "Covers, waterproof throws, a dedicated cushion, lint rollers: what to look for to protect your sofa when your dog or cat loves to curl up on it."
+intro = "In winter, dogs and cats love to snuggle on the sofa. Rather than banning it, a few practical protections keep the living room clean and give everyone a warm spot."
+sections = [
+  { h = "The most practical protections", bullets = [
+      "A machine-washable sofa cover that fits your model.",
+      "A waterproof throw on their favourite spot.",
+      "A smooth-surface fabric that hair clings to less.",
+  ] },
+  { h = "Give them their own spot", bullets = [
+      "A dedicated cushion or bed on one corner of the sofa.",
+      "A scratching mat nearby so the cat leaves the armrests alone.",
+      "Reward them when they settle in the right place.",
+  ] },
+  { h = "Easy cleaning", bullets = [
+      "A reusable pet hair roller for a quick clean.",
+      "Vacuum with an upholstery tool once a week.",
+      "Wash the throw regularly to keep it fresh.",
+  ] },
+]
+picks = [
+  { label = "Washable sofa covers", why = "Full protection that's easy to wash.", query = "stretch sofa cover washable" },
+  { label = "Waterproof pet throws", why = "For their favourite spot.", query = "waterproof pet blanket couch" },
+  { label = "Reusable pet hair rollers", why = "A clean sofa in seconds.", query = "reusable pet hair remover roller" },
+]
+faq = [
+  { q = "How do I stop my cat scratching the sofa?", a = "Offer a scratching post or mat right next to it, rub in a little catnip and praise your cat when it uses it. A thick cover protects in the meantime." },
 ]
