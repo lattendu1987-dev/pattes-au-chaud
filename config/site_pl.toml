@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/pl/"
 # Identyfikator programu AliExpress PL w Awin (awinmid). Puste = linki bez prowizji.
 awin_mid = "12044"
 awin_affid = "3138840"
-updated = "2026-12-29"
+updated = "2027-01-01"
 
 [[guide]]
 slug = "buty-dla-psa-zima"
@@ -874,4 +874,36 @@ picks = [
 ]
 faq = [
   { q = "Jak oduczyć kota drapania kanapy?", a = "Postaw drapak lub matę do drapania tuż obok, natrzyj ją odrobiną kocimiętki i chwal kota, gdy z niej korzysta. Gruby pokrowiec chroni w międzyczasie." },
+]
+
+[[guide]]
+slug = "domek-dla-kota-na-zewnatrz-zima"
+icon = "🏠"
+title = "Domek dla kota wychodzącego zimą: suchy i ciepły kąt"
+description = "Ocieplony domek, samogrzejąca mata, wodoodporne schronienie, podgrzewana miska: na co zwrócić uwagę, by wyposażyć kota, który zimą żyje lub wychodzi na zewnątrz."
+intro = "Niektóre koty spędzają sporo czasu na dworze, nawet w styczniu. Dobrze przemyślany domek daje im suche schronienie osłonięte od wiatru, tuż obok domu."
+sections = [
+  { h = "Wybór domku", bullets = [
+      "Ocieplony, wodoodporny domek, podniesiony nad zimną i wilgotną ziemię.",
+      "Odpowiedni rozmiar: mała przestrzeń lepiej trzyma ciepło.",
+      "Wejście z boku lub z klapką, by odciąć wiatr.",
+  ] },
+  { h = "Przytulne wnętrze", bullets = [
+      "Samogrzejąca mata, która oddaje ciepło kota, bez prądu.",
+      "Sucha słoma zamiast koca, który zatrzymuje wilgoć.",
+      "Regularnie sprawdzaj, czy wszystko jest suche.",
+  ] },
+  { h = "Dobre miejsce", bullets = [
+      "W osłoniętym kącie: pod daszkiem, przy ścianie, z dala od przejścia.",
+      "Wejście skierowane w stronę przeciwną do wiatru.",
+      "Miska z wodą obok, często wymieniana, by nie zamarzła.",
+  ] },
+]
+picks = [
+  { label = "Ocieplone domki dla kota", why = "Suche schronienie osłonięte od wiatru.", query = "insulated outdoor cat house waterproof" },
+  { label = "Samogrzejące maty dla kota", why = "Ciepło bez prądu.", query = "self warming cat pad" },
+  { label = "Podgrzewane miski na zewnątrz", why = "Woda dostępna nawet przy mrozie.", query = "heated outdoor pet water bowl" },
+]
+faq = [
+  { q = "Kot nie chce korzystać z domku. Co robić?", a = "Daj mu czas: włóż do środka ubranie z twoim zapachem, kilka smakołyków lub trochę kocimiętki i nie przestawiaj domku zbyt często." },
 ]

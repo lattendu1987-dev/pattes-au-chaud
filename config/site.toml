@@ -11,7 +11,7 @@ tagline = "Guides d'achat pour bien équiper vos animaux, surtout quand il fait 
 base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/"
 # Identifiant Partenaires Amazon.fr (ex. "pattesauchaud-21"). Vide = liens sans commission.
 amazon_tag = "pattesauchaud-21"
-updated = "2026-12-29"
+updated = "2027-01-01"
 
 [[guide]]
 slug = "bottes-chien-hiver"
@@ -928,4 +928,37 @@ picks = [
 ]
 faq = [
   { q = "Comment empêcher le chat de griffer le canapé ?", a = "Proposez un griffoir ou un tapis à griffer juste à côté, frottez-y un peu d'herbe à chat et félicitez-le quand il l'utilise. Une housse épaisse protège en attendant." },
+]
+
+[[guide]]
+slug = "abri-chat-exterieur-hiver"
+date = "2027-01-01"
+icon = "🏠"
+title = "Abri pour chat d'extérieur en hiver : lui offrir un coin au sec et au chaud"
+description = "Niche isolée, coussin autochauffant, abri imperméable, gamelle antigel : les critères pour équiper un chat qui vit ou sort dehors quand il fait froid."
+intro = "Certains chats passent une bonne partie de la journée dehors, même en janvier. Un abri bien pensé leur offre un refuge sec et abrité du vent, tout près de la maison."
+sections = [
+  { h = "Choisir l'abri", bullets = [
+      "Une niche isolée et imperméable, surélevée du sol froid et humide.",
+      "Une taille juste : un petit espace garde mieux la chaleur.",
+      "Une entrée de côté ou avec un rabat pour couper le vent.",
+  ] },
+  { h = "L'intérieur douillet", bullets = [
+      "Un coussin autochauffant qui renvoie la chaleur du chat, sans électricité.",
+      "De la paille sèche plutôt qu'une couverture, qui garde l'humidité.",
+      "Vérifiez régulièrement que tout reste bien sec.",
+  ] },
+  { h = "Bien le placer", bullets = [
+      "Dans un coin abrité : sous un auvent, contre un mur, loin du passage.",
+      "L'entrée tournée à l'opposé des vents dominants.",
+      "Une gamelle d'eau à côté, à changer souvent pour éviter le gel.",
+  ] },
+]
+picks = [
+  { label = "Niches isolées pour chat d'extérieur", why = "Un refuge sec et abrité du vent.", query = "niche chat exterieur isolee impermeable" },
+  { label = "Coussins autochauffants pour chat", why = "De la chaleur sans électricité.", query = "coussin autochauffant chat" },
+  { label = "Gamelles chauffantes pour l'extérieur", why = "Pour garder l'eau accessible quand il gèle.", query = "gamelle chauffante exterieur chat" },
+]
+faq = [
+  { q = "Mon chat n'utilise pas l'abri. Que faire ?", a = "Laissez-lui le temps de s'habituer : placez-y un vêtement qui porte votre odeur, quelques friandises ou un peu d'herbe à chat, et évitez de le déplacer trop souvent." },
 ]

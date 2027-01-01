@@ -8,7 +8,7 @@ base_url = "https://lattendu1987-dev.github.io/pattes-au-chaud/en/"
 # Amazon.com Associates tracking ID (e.g. "warmpaws-20"). Empty = links without commission.
 amazon_tag = "warmpaws-20"
 amazon_domain = "www.amazon.com"
-updated = "2026-12-29"
+updated = "2027-01-01"
 
 [[guide]]
 slug = "dog-boots-winter"
@@ -898,4 +898,37 @@ picks = [
 ]
 faq = [
   { q = "How do I stop my cat scratching the sofa?", a = "Offer a scratching post or mat right next to it, rub in a little catnip and praise your cat when it uses it. A thick cover protects in the meantime." },
+]
+
+[[guide]]
+slug = "outdoor-cat-shelter-winter"
+date = "2027-01-01"
+icon = "🏠"
+title = "Outdoor cat shelter in winter: a dry, warm spot for your cat"
+description = "Insulated house, self-warming pad, waterproof shelter, heated bowl: what to look for to equip a cat that lives or roams outdoors in the cold."
+intro = "Some cats spend a good part of the day outside, even in January. A well-designed shelter gives them a dry refuge out of the wind, close to home."
+sections = [
+  { h = "Choosing the shelter", bullets = [
+      "An insulated, waterproof house raised off the cold, damp ground.",
+      "The right size: a small space holds heat better.",
+      "A side entrance or a flap to block the wind.",
+  ] },
+  { h = "A cosy inside", bullets = [
+      "A self-warming pad that reflects the cat's own heat, no electricity needed.",
+      "Dry straw rather than a blanket, which holds moisture.",
+      "Check regularly that everything stays dry.",
+  ] },
+  { h = "Placing it well", bullets = [
+      "In a sheltered corner: under an awning, against a wall, away from foot traffic.",
+      "The entrance facing away from the prevailing wind.",
+      "A water bowl nearby, refreshed often so it doesn't freeze.",
+  ] },
+]
+picks = [
+  { label = "Insulated outdoor cat houses", why = "A dry refuge out of the wind.", query = "insulated outdoor cat house waterproof" },
+  { label = "Self-warming cat pads", why = "Warmth without electricity.", query = "self warming cat pad" },
+  { label = "Heated outdoor pet bowls", why = "Keeps water available when it freezes.", query = "heated outdoor pet water bowl" },
+]
+faq = [
+  { q = "My cat won't use the shelter. What can I do?", a = "Give it time: put in a piece of clothing with your scent, a few treats or some catnip, and avoid moving it too often." },
 ]
